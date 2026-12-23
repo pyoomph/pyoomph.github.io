@@ -51,6 +51,14 @@
     <p>should install the recent release. 
     For maximum performance and system-specific information, please refer to the sections below. </p>
   
+    <p>Alternatively, you can use <a href="https://docs.astral.sh/uv/">uv</a> instead of <code>pip</code>. It installs pyoomph into a virtual environment and downloads a suitable Python version if required:</p>
+        <codebox>
+            <p>uv venv --python 3.12</p>
+            <p>uv pip install pyoomph</p>
+        </codebox>
+
+    <p>Activate the environment by <code>source .venv/bin/activate</code> (Windows: <code>.venv\Scripts\activate</code>) before you run pyoomph. In such an environment, use <code>uv pip</code> wherever <code>python -m pip</code> is mentioned below. For compilation from source, please stick to <code>pip</code>.</p>
+
     <p>If you cannot manage to install it, refer to our <a href="https://pyoomph.readthedocs.io/">tutorial</a>. If this cannot help, you can ask for help (c.diddens@utwente.nl)</p>
 
     <center><h2 id="on-windows">On Windows</h2></center>
